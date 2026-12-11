@@ -44,11 +44,11 @@ const Cooky = {
 
 ## 📊 Estadísticas
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/CookyDevJS?style=for-the-badge&color=5865F2&labelColor=1a1b27" alt="Seguidores en GitHub" />
-  <img src="https://img.shields.io/github/stars/CookyDevJS?style=for-the-badge&color=5865F2&labelColor=1a1b27" alt="Estrellas en GitHub" />
-  <img src="https://komarev.com/ghpvc/?username=CookyDevJS&style=for-the-badge&color=5865F2&labelColor=1a1b27&label=VISITAS" alt="Visitas al perfil" />
-</p>
+<div align="center">
+  <img src="https://img.shields.io/github/followers/CookyDevJS?style=for-the-badge&color=5865F2&labelColor=1a1b27&label=Seguidores" alt="Seguidores en GitHub" />
+  <img src="https://img.shields.io/github/stars/CookyDevJS?style=for-the-badge&color=5865F2&labelColor=1a1b27&label=Estrellas" alt="Estrellas en GitHub" />
+  <img src="https://komarev.com/ghpvc/?username=CookyDevJS&style=for-the-badge&color=5865F2&labelColor=1a1b27&label=Visitas" alt="Visitas al perfil" />
+</div>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=CookyDevJS&theme=tokyonight&hide_border=true&ring=5865F2&fire=5865F2&currStreakLabel=5865F2" alt="Racha de contribuciones en GitHub" />
