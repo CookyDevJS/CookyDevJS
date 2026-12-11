@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:5865F2&height=190&section=header&text=Cooky&fontSize=56&fontColor=ffffff&fontAlignY=35&desc=Full%20Stack%20Developer%20%E2%80%A2%20Discord%20Bots%20%E2%80%A2%20DJ&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Cooky Banner" />
+
 <h1 align="center">👋 ¡Hola! Soy Cooky</h1>
 <h3 align="center">💻 Full Stack Developer • 🤖 Discord Bots • 🎧 DJ</h3>
 
