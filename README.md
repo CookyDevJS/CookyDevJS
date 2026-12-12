@@ -59,7 +59,7 @@ const Cooky = {
 ## 💻 Discord
 
 <p align="center">
-  <img src="https://lanyard.cnrad.dev/api/528860743437910016?theme=dark&animated=true&showDisplayName=true&borderRadius=20px" alt="Estado de Discord" />
+  <img src="https://lanyard.cnrad.dev/api/1559915683767132162?theme=dark&animated=true&showDisplayName=true&borderRadius=20px" alt="Estado de Discord" />
 </p>
 
 ---
